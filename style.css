@@ -1,0 +1,457 @@
+*:not(i){
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Bellefair", serif !important;
+}
+
+:root {
+    --main-color: #D83054;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.active,
+.nav-link.active {
+    color: var(--main-color) !important;
+}
+
+.scroll {
+    background-color: #000000;
+}
+
+.navbar {
+    z-index: 1000;
+    width: 100%;
+}
+
+.logo {
+    width: 130px;
+}
+
+.nav-link {
+    font-size: 14px !important;
+
+}
+
+/* //////////////////////////////////////////////////////////// */
+.main-container {
+    position: relative;
+    top: 0;
+    height: 800px;
+    background-image: url("img/valentines-day-gift-box-and-roses-bouquet-e1620280999718.jpg");
+    background-size: cover;
+    color: #fff;
+}
+
+.main-content {
+    background-image: linear-gradient(to left, black, rgba(0, 0, 0, 0.294), rgba(0, 0, 0, 0.264));
+    line-height: 30px;
+    width: 100%;
+    height: 100%;
+}
+
+main {
+    width: 20%;
+}
+
+.main-content h1 {
+    font-size: 55px;
+    max-width: 600px;
+}
+
+.main-content button {
+    cursor: pointer;
+    background-color: var(--main-color);
+    padding: 10px 30px;
+    border: none;
+    margin-top: 20px;
+    color: #fff;
+    letter-spacing: 1px;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #c8294b;
+}
+
+/* ///////////////////////////////////////////////////////////////// */
+.about-container {
+    margin: 150px 0;
+}
+
+.image {
+    background-image: url("/img/rose-petals-and-roses-e1620280953972.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100% !important;
+}
+
+.read-more {
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.img-icon {
+    transition: .3s;
+    cursor: pointer;
+}
+
+.img-icon:hover {
+    transform: translateY(-15px);
+}
+
+.responsive-height {
+    height: 200px;
+}
+
+@media (max-width: 575.98px) {
+    .responsive-height {
+        height: 400px !important;
+    }
+}
+
+/* ////////////////////////////////////////////////////////////////////////// */
+@media (max-width: 768px) {
+    .types-img {
+        height: 500px !important;
+        margin-top: 50px;
+    }
+
+    .type1 {
+        top: 0px !important;
+        left: 2% !important;
+        max-width: 380px !important;
+        max-height: 380px !important;
+    }
+
+    .type2 {
+        max-width: 300px !important;
+        max-height: 300px !important;
+        left: 40% !important;
+        top: 30% !important;
+    }
+
+    .type3 {
+        top: 55% !important;
+        left: 15% !important;
+    }
+
+
+
+}
+
+.types-container {
+    margin: 150px 0;
+}
+
+.types-container p {
+    font-size: 14px;
+    color: gray;
+}
+
+.types-container button {
+    background-color: var(--main-color);
+    color: #fff;
+    font-size: 14px;
+    border: none;
+    padding: 15px 0;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -25px;
+}
+
+.type1,
+.type2,
+.type3 {
+    border: 15px solid white;
+    background-color: #fff;
+}
+
+.type1 {
+    position: absolute;
+    max-width: 300px;
+    max-height: 300px;
+    left: -9%;
+    top: -7%;
+}
+
+.type2 {
+    position: absolute;
+    max-width: 260px;
+    max-height: 260px;
+    left: 30%;
+    top: 22%;
+}
+
+.type3 {
+    position: absolute;
+    max-width: 230px;
+    max-height: 230px;
+    top: 45%;
+    left: 2%;
+}
+
+/* ////////////////////////////////////////////////////////////// */
+.proprities-container {
+    height: 550px;
+    background-image: url("img/red-rose-flowers-bouquet-e1620281095732.jpg");
+    background-size: cover;
+    background-position: top center;
+    color: #fff;
+    position: relative;
+    line-height: 30px;
+    margin: 100px 0;
+}
+
+.proprities-container::after {
+    content: "";
+    background-image: linear-gradient(to left, black, rgba(0, 0, 0, 0.434), rgba(0, 0, 0, 0.34));
+    background-size: cover;
+    line-height: 30px;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.proprities-content {
+    z-index: 10;
+    position: relative;
+
+}
+
+.pregress p {
+    font-size: 13px;
+}
+
+
+.pregress span {
+    position: absolute;
+    top: -25px;
+    right: 20%;
+    font-size: 11px;
+}
+
+.proprities-container hr {
+    height: 3px !important;
+    border-radius: 2px;
+    border: none;
+    background-color: #D83054;
+    width: 0;
+    opacity: 1;
+    margin: 0;
+}
+
+/* //////////////////////////////////////////////////////////////  */
+
+.news-container {
+    margin: 200px 0;
+    height: 800px;
+}
+
+.news-type1,
+.news-type2,
+.news-type3,
+.news-content {
+    border: 15px solid white;
+    background-color: #fff;
+}
+
+.news-type2 {
+    position: absolute;
+    top: 70%;
+    right: 40%;
+
+}
+
+.news-type3 {
+    max-width: 600px;
+    max-height: 440px;
+}
+
+.news-content {
+    width: 75%;
+    position: absolute;
+    top: 70%;
+    left: -15%;
+}
+
+.news-content button {
+    width: 100%;
+    padding: 15px 0;
+    background-color: var(--main-color);
+    color: #fff;
+    font-size: 14px;
+    border: none;
+}
+
+.news-content button:hover {
+    background-color: #c8294b;
+}
+
+@media (max-width: 768px) {
+    .news-container {
+        height: 1200px !important;
+    }
+
+    .news-type2 {
+        top: 50% !important;
+        right: 52% !important;
+    }
+
+    .news-content {
+        width: 100% !important;
+        top: 90%;
+        left: 0;
+    }
+
+
+}
+
+/* ////////////////////////////////////////////////////////////// */
+
+.collection-container {
+    margin: 150px 0;
+}
+
+.collection-container button {
+    background-color: var(--main-color);
+    color: #fff;
+    width: 100%;
+    border: none;
+    padding: 15px 0;
+    font-size: 13px;
+}
+
+.collection-container button:hover {
+    background-color: #c8294b;
+}
+
+.collection-container ul {
+    padding: 0;
+}
+
+.collection-container .image-container {
+    width: 327px;
+    height: 210px;
+    overflow: hidden;
+}
+
+.image-collection {
+    transition: .3s;
+}
+
+.collection-container .image-container:hover .image-collection {
+    transform: scale(1.1);
+}
+
+.collection-content i {
+    font-family: "Font Awesome 6 Free" !important;
+    color: var(--main-color);
+    margin-right: 2px;
+    font-size: 10px;
+}
+
+@media (max-width: 768px) {
+    .collection-content {
+        box-shadow: 0px 0px 5px 5px #ddd !important;
+        margin: 60px 0 !important;
+    }
+}
+
+/* ////////////////////////////////////////////////////////////////////// */
+.bg-fixed-image {
+    margin: 150px 0;
+}
+
+.fixed-image {
+    background-image: url("img/valentines-day-gift-box-and-roses-bouquet-1-e1620281226517.jpg");
+    height: 400px;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* /////////////////////////////////////////////////////////////////////////// */
+.instagram-section {
+    text-align: center;
+    padding: 50px 0;
+}
+
+.insta-username {
+    font-size: 18px;
+    color: #C71585;
+    margin-bottom: 10px;
+}
+
+.instagram-section h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+
+
+/* ///////////////////////////////////////////////////////////////// */
+.footer {
+    background-image: url("/img/valentines-day-gift-box-and-roses-bouquet-1-e1620281226517.jpg");
+    color: #fff;
+}
+
+.footer-content {
+    background: linear-gradient(to left, black, rgba(0, 0, 0, 0.264));
+    padding: 40px 10%;
+    width: 100% !important;
+}
+
+.footer-logo {
+    width: 150px;
+}
+
+.footer-menu {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin: 0 auto;
+}
+
+.footer-menu li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+}
+
+.footer-social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-social i {
+    font-size: 15px;
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+.footer-bottom {
+    font-size: 14px;
+    opacity: 0.8;
+    
+}
+
+.footer-policy a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 15px;
+}
